@@ -31,9 +31,9 @@ export const Hero = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-8">
-              <Button size="lg" className="flex items-center gap-2">
+              {/* <Button size="lg" className="flex items-center gap-2">
                 Start Your Journey
-              </Button>
+              </Button> */}
             </div>
           </motion.div>
         </div>
