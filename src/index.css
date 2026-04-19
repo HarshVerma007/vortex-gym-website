@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Arial Black", sans-serif;
+  
+  --color-brand-orange: #FF5F00;
+  --color-brand-black: #050505;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-white font-sans cursor-none;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-[-0.05em] uppercase;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(255, 95, 0, 0.4);
+  }
+  
+  .glass-effect {
+    @apply bg-white/5 backdrop-blur-[10px] border border-white/10;
+  }
+
+  .text-stroke {
+    -webkit-text-stroke: 1px white;
+    @apply text-transparent opacity-30;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+}
+
+/* Custom Cursor Styles for mobile fallback */
+@media (max-width: 1024px) {
+  body {
+    cursor: auto !important;
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar but keep functionality if preferred, or just style it */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full hover:bg-orange-500 transition-colors;
+}
+
